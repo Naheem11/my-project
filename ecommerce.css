@@ -1,0 +1,72 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: sans-seri;
+}
+#top-container{
+    background-color: #000;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    font-size: large;
+    justify-content: space-between;
+}
+#logo{
+    color: #fff;
+    font-size: larger;
+}
+.navbar{
+    color: #fff;
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+}
+.navbar li:hover{
+    color: rgb(66, 66, 150);
+    cursor: pointer;
+}
+#container{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 70px;
+}
+.demo{
+    margin-left: 100px;
+}
+#price{
+    color: blue;
+    margin: 10px;
+}
+#demo1{
+    margin: 0px;
+    font-size: large;
+}
+#demo2{
+    margin: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    list-style-type: disc;
+    font-size: large;
+}
+button{
+    background-color: blue;
+    color: #fff;
+    border: #fff;
+    padding: 10px;
+    margin-top: 00px;
+    border-radius: 3px;
+}
+button:hover{
+    background-color: rgb(24, 24, 70);
+    cursor: pointer;
+}
+#footer{
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 5px;
+    font-size: small;
+    margin-top: 50px;
+}

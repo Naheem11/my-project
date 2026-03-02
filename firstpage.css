@@ -1,0 +1,100 @@
+.demo1{
+    text-align: center;
+    color: #000;
+    font-weight: 500;
+}
+.demo2{
+    text-align: center;
+    color: #ff4500;
+    font-weight: 400;
+}
+body{
+    font-family: sans-serif;
+}
+.demo4{
+    width: 600px;
+    background-color: #fff;
+    margin-left: 30%;
+    margin-top: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .9);
+    padding: 20px;
+}
+input{
+    width: 90%;
+    padding: 10px;
+    color: #ff4500;
+    margin: 10px;
+}
+input::placeholder{
+    font-weight: 400;
+    color: #ff4500;
+}
+.demo3{
+    color: #ff4500;
+    text-decoration: none;
+    margin-left: 75%;
+}
+button{
+    text-decoration: none;
+    width: 90%;
+    background-color: #ff4500;
+    margin-left: 30px;
+    margin-top: 30px;
+    padding: 7px;
+    border: #fff;
+    border-radius: 5PX;
+}
+a{
+    text-decoration: none;
+    font-weight: 600;
+    color: #fff;
+    text-align: center;
+}
+.demo5{
+    width: 180px;
+    padding: 20px;
+    background: #ecdcdc;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: 0,3s ease;
+}
+.demo6{
+    font-variant: small-caps;
+    text-align: center;
+    font-weight: 600;
+    color: #ff4500;
+}
+.demo7{
+    text-align: center;
+    color: #ff4500;
+}
+.demo8{
+    text-decoration: none;
+    font-weight: 600;
+    color: #fff;
+    text-align: center;
+}
+.demo9{
+    border: 10px;
+    width: 30%;
+    margin-left: 350px;
+    box-shadow: 0 0 10PX rgba(0, 0, 0, .9);
+    padding: 20PX;
+    border-radius: 5px;
+    margin-top: -200px;
+}
+.container-wrapper{
+    display: flex;
+    gap: 80px;
+    margin-top: 30px;
+    margin-left: 50px;
+}
+.demo5:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+.demo10{
+    display: block;
+    margin-left: 10px;
+}

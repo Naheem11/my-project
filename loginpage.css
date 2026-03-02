@@ -1,0 +1,15 @@
+.demo1{
+    width: 600px;
+    background-color: #fff;
+    margin-left: 30%;
+    margin-top: 0px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .9);
+}
+.demo2{
+    background-color: orangered;
+    padding: 5px;
+    border-bottom: 2px;
+}
+.font{
+    font-family: sans-serif;
+}

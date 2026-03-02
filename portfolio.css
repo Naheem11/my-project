@@ -1,0 +1,88 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    page: 00%;
+}
+#top-container{
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#logo{
+    margin: 10px;
+    font-size: 25px;
+}
+nav ul{
+    display: flex;
+    gap: 25px;
+    list-style-type: none;
+    padding: 20px;
+    cursor: pointer;
+}
+li:hover{
+    color: rgb(0, 119, 255);
+}
+.fonts{
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+}
+#body-container{
+    background-color: hsl(212, 100%, 50%);
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+button{
+    width: 120px;
+    padding: 10px;
+    font-size: 15px;
+    margin: auto;
+    border: none;
+    border-radius: 10px;
+    color: rgb(0, 119, 255);
+}
+button:hover{
+    background-color: gray;
+}
+#second-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8%;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+.topic{
+    color: rgb(0, 119, 255);
+}
+#sylla{
+    width: 20%;
+    padding: 50px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 5px 5px 15px grey;
+    
+}
+#sylla:hover{
+    transform: translateY(-5px);
+    transition: 1s ease-in;
+}
+section{
+    background-color: black;
+    margin-top: 5%;
+    padding: 10px;
+}
+footer{
+    color: #fff;
+    text-align: center;
+    font-size: 12px;
+}
